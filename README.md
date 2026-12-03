@@ -17,6 +17,10 @@
 
 <p align="center"><strong>▶ Start learning in your browser: <a href="https://cargoo-academy.vercel.app/">cargoo-academy.vercel.app</a></strong><br>Nothing to install, no sign-in. Your progress stays in your browser.</p>
 
+<p align="center">
+  <a href="https://cargoo-academy.vercel.app/"><img src="docs/cargoo-academy-promo.gif" alt="Priya, a cartoon team lead, presents Cargoo Academy on an office screen: the lesson path, a hands-on terminal, a cartoon episode and the badge collection" width="720"></a>
+</p>
+
 ---
 
 Most people learn AI tools by trial and error: a prompt here, a blog post there, and a lot of
