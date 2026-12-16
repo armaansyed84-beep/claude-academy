@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-12-17)
 
 - Phones: See-it diagrams are drawn on their side (top to bottom) so their labels stay readable;
   Cargoo is smaller and stays in his corner instead of walking over the content, and his bubble
